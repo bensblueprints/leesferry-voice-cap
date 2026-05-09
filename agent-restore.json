@@ -1,0 +1,32 @@
+{
+  "conversation_config": {
+    "agent": {
+      "prompt": {
+        "rag": {
+          "enabled": true,
+          "embedding_model": "e5_mistral_7b_instruct",
+          "max_vector_distance": 0.5,
+          "max_documents_length": 8000,
+          "max_retrieved_rag_chunks_count": 4
+        },
+        "built_in_tools": {
+          "transfer_to_number": {
+            "type": "system",
+            "name": "transfer_to_number",
+            "description": "Transfer caller to Dave Trimble at (928) 380-4504. Phone-only.",
+            "params": {
+              "system_tool_type": "transfer_to_number",
+              "transfers": [
+                {
+                  "phone_number": "+19283804504",
+                  "condition": "Caller asked for Dave or a real person on a phone call.",
+                  "transfer_type": "conference"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

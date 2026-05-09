@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap");
+
+html, body { background: #1c1410; color: #fef3e2; font-family: "Inter", system-ui, sans-serif; }
+
+.river-grain {
+  background-image:
+    radial-gradient(rgba(251,191,36,0.08) 1px, transparent 1px),
+    radial-gradient(rgba(168,162,158,0.05) 1px, transparent 1px);
+  background-size: 28px 28px, 14px 14px;
+  background-position: 0 0, 7px 7px;
+}

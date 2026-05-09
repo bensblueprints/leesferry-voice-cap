@@ -1,0 +1,23 @@
+{
+  "conversation_config": {
+    "agent": {
+      "prompt": {
+        "knowledge_base": [
+          {"id":"D3xiDLBDxe48JN4WDZdw","name":"LFOTF_home","type":"url","usage_mode":"auto"},
+          {"id":"4yuCkDhxgURZvQVPvaLf","name":"LFOTF_backhaul","type":"url","usage_mode":"auto"},
+          {"id":"DluIKNisDloS0vx07KgP","name":"LFOTF_guides","type":"url","usage_mode":"auto"},
+          {"id":"dRrGooWbJwkNC7Xn0YyI","name":"LFOTF_lodging","type":"url","usage_mode":"auto"},
+          {"id":"WpIot5ZjxHEzxVaERMMQ","name":"LFOTF_booking","type":"url","usage_mode":"auto"}
+        ]
+      }
+    }
+  },
+  "platform_settings": {
+    "workspace_overrides": {
+      "webhooks": {
+        "post_call_webhook_id": "93533b13b1f34f2cba0bda847ece2e9f",
+        "events": ["transcript"]
+      }
+    }
+  }
+}

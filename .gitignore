@@ -1,0 +1,11 @@
+node_modules
+.next
+.env
+.env.local
+data
+*.log
+agent-*-response.json
+agent-create-response.json
+agent-update-response.json
+agent-kb-resp.json
+agent-prompt-resp.json
